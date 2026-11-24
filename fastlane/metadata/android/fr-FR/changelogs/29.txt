@@ -1,0 +1,10 @@
+Tiroir plus fluide, réglages plus nets, icônes corrigées.
+
+- Tiroir en pages : pages préchargées ; balayage vers le bas le ferme
+- Réglages : titres fixes, cartes plus larges, lignes grisées cliquables
+- Interrupteur Normaliser la taille des icônes
+- Icônes alignées avec des libellés sur deux lignes
+- Bouton Boutique : ouvre les boutiques installées
+- Plus de packs trouvés ; jour/nuit plus rapides
+- Retrait dans un dossier de deux applis annulable
+- Réglages au-dessus des boutons de navigation

@@ -1,0 +1,9 @@
+Réglages plus clairs, accueil qui garde la page.
+
+- Revenir à la page par défaut : désactivez cette option pour garder votre page
+- Les aperçus suivent chaque réglage
+- Les packs d’icônes clairs et sombres suivent le thème
+- Tiroir en zoom : ouverture depuis une échelle double, avec aperçu
+- Recherche dans les sélecteurs d’applis des actions et des cartes
+- La configuration ne redémarre plus après avoir choisi Supernova
+- Widgets inclinés et contrôles blancs : corrigés
