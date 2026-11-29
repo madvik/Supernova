@@ -27,7 +27,7 @@
 <p>Le balayage, le double appui, le pincement et les gestes à deux doigts peuvent ouvrir des applis, des raccourcis, le tiroir, les notifications ou la recherche, ou verrouiller l’écran.</p>
 
 <p><b>Flux et cartes</b></p>
-<p>Une page facultative à côté de l’écran d’accueil, avec votre calendrier, les commandes multimédia, vos contacts favoris et vos propres cartes. Les cartes contiennent des applis et des raccourcis ou un widget ; vous pouvez les épingler, les réordonner et changer leur couleur.</p>
+<p>Une page facultative à côté de l’écran d’accueil, avec votre calendrier, les commandes multimédia, vos contacts favoris et vos propres cartes. Les cartes contiennent des applis et des raccourcis ou un widget ; vous pouvez les réordonner, les redimensionner et changer leur couleur.</p>
 
 <p><b>Sauvegarde</b></p>
 <p>Exportez et restaurez toute votre configuration, y compris la disposition et les réglages, dans un fichier, ou importez votre écran d’accueil depuis la sauvegarde d’un autre lanceur.</p>

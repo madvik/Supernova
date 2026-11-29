@@ -1,0 +1,10 @@
+Widgets plein écran, dossiers imbriqués, icônes de même taille.
+
+- Flux : widgets plein écran ; redimensionner via le menu
+- Dossiers dans les dossiers, sur l’accueil et dans le dock
+- Même taille d’icônes sur l’accueil, le dock et le tiroir
+- Le bouton d’accueil peut ouvrir une appli ou un raccourci
+- Pastilles pour chaque raccourci épinglé
+- Balayage d’onglets vers le suivant ; fond du tiroir transparent
+- Appuis sur l’accueil vide : fond d’écran animé
+- Pages invisibles : corrigées

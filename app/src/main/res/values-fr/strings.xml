@@ -4,7 +4,7 @@
          accessibility and notification-access lists); debug builds rename it. -->
     <string name="app_label">Supernova</string>
     <string name="settings">Paramètres</string>
-    <string name="set_default_launcher">Définir comme lanceur par défaut</string>
+    <string name="default_launcher">Lanceur par défaut</string>
     <string name="add_page">Ajouter une page</string>
     <string name="remove_page">Supprimer cette page</string>
     <string name="page_removed">Page supprimée</string>
@@ -92,6 +92,7 @@
     <string name="backup_export_failed">Échec de l’export : %1$s</string>
     <string name="backup_import_failed">Échec de l’import : %1$s</string>
     <string name="shortcut_failed">Impossible de lancer le raccourci</string>
+    <string name="shortcut_gone">Ce raccourci n’existe plus. Ajoutez-le à nouveau depuis %1$s.</string>
     <string name="unable_to_launch">Impossible de lancer %1$s</string>
     <string name="grid_rows">Lignes</string>
     <string name="grid_cols">Colonnes</string>
@@ -711,13 +712,13 @@
     <string name="label_font">Police des libellés</string>
     <string name="label_single_line">Libellés sur une seule ligne</string>
     <string name="label_even_rows">Espacement régulier des lignes</string>
-    <string name="label_even_rows_summary">Les lignes du tiroir et des dossiers gardent la place pour des libellés sur deux lignes</string>
+    <string name="label_even_rows_summary">Les lignes gardent la place pour des libellés sur deux lignes</string>
     <!-- The Home screen's Icon size bar and Label card. The card
          names its controls briefly because they sit under its "Label"
          header; search lists them by the longer names above. -->
     <string name="icon_size">Taille des icônes</string>
     <!-- Under an Icon size bar when icons are drawn smaller to fit the grid. -->
-    <string name="icon_size_fitted">Les icônes sont à la taille maximale permise par cette grille. Réduisez le nombre de lignes ou de colonnes, ou désactivez les libellés, pour agrandir les icônes.</string>
+    <string name="icon_size_fitted">Les icônes sont à la taille maximale permise par cette grille. Réduisez le nombre de lignes ou de colonnes pour agrandir les icônes.</string>
     <string name="label_group">Libellés des icônes</string>
     <string name="label_card_size">Taille</string>
     <string name="label_card_font">Police</string>
@@ -756,7 +757,7 @@
     <string name="style_slot_text">Texte</string>
     <string name="style_slot_accent">Accentuation</string>
     <string name="style_fixed_colors">Couleurs fixes</string>
-    <string name="style_role_primary">Principale</string>
+    <string name="style_role_primary">Variante principale</string>
     <string name="style_role_neutral">Neutre</string>
     <string name="style_role_neutral_variant">Variante neutre</string>
     <string name="style_opacity">Opacité</string>
@@ -856,6 +857,7 @@
     <string name="copied_to_clipboard">Copié dans le presse-papiers</string>
     <string name="contacts_permission_needed">Autorisez l’accès aux contacts pour rechercher des contacts</string>
     <string name="chip_play_store">Play Store</string>
+    <string name="search_bar_chip_store">Boutique d’applis</string>
     <string name="chip_maps">Maps</string>
     <string name="chip_youtube">YouTube</string>
     <string name="chip_wikipedia">Wikipédia</string>
@@ -871,6 +873,7 @@
     <string name="needs_swipe_up_drawer">Nécessite « Balayage vers le haut » réglé sur l’ouverture du tiroir d’applications, dans Gestes</string>
     <string name="needs_dock">Nécessite le dock, dans Dock</string>
     <string name="needs_badges">Nécessite les pastilles de notification, dans Icônes et libellés</string>
+    <string name="needs_two_line_labels">Les libellés sur une seule ligne sont activés, dans Écran d’accueil</string>
     <string name="needs_animations">Les animations sont désactivées, dans Écran d’accueil</string>
     <string name="infinite_scroll_summary">Balayez au-delà de la dernière page pour atteindre la première ; désactive les gestes de balayage gauche/droite</string>
     <string name="settings_search_no_matches">Aucun paramètre ne correspond à « %1$s »</string>
@@ -952,7 +955,7 @@
     <string name="hide_status_bar">Masquer la barre d’état</string>
     <string name="status_bar_icons">Couleur des icônes de la barre d’état</string>
     <string name="status_icons_auto">Suivre le thème</string>
-    <string name="status_icons_wallpaper">Selon le fond d’écran</string>
+    <string name="status_icons_wallpaper">Automatique</string>
     <string name="status_icons_dark">Icônes sombres</string>
     <string name="status_icons_light">Icônes claires</string>
     <string name="transparent_nav">Barre de navigation transparente</string>
@@ -977,7 +980,6 @@
     <string name="feed_media_needs_access">Nécessite l’accès aux notifications</string>
     <string name="feed_media_needs_access_summary">Appuyez pour l’autoriser, afin que la carte affiche ce qui est en cours de lecture</string>
     <string name="feed_disabled_hint">Activez d’abord la page du flux dans les paramètres</string>
-    <string name="feed_add_card">Ajouter une carte</string>
     <string name="feed_calendar_title">Calendrier</string>
     <string name="feed_calendar_permission">Autorisez l’accès au calendrier pour voir les événements à venir</string>
     <string name="feed_contacts_title">Contacts favoris</string>
@@ -988,8 +990,6 @@
     <string name="media_play_pause">Lire ou mettre en pause</string>
     <string name="media_next">Piste suivante</string>
     <string name="media_previous">Piste précédente</string>
-    <string name="card_widget_height_value">%1$d dp</string>
-    <string name="card_widget_fill">Remplir la page</string>
     <string name="feed_settings">Paramètres du flux</string>
     <string name="feed_empty_title">Votre flux</string>
     <string name="feed_empty_text">Gardez à un balayage de l’accueil les widgets, applis et raccourcis que vous utilisez le plus.</string>
@@ -1003,12 +1003,9 @@
     <string name="feed_ready_made">Cartes prêtes à l’emploi</string>
     <string name="card_menu_remove">Retirer</string>
     <string name="card_removed">Carte retirée</string>
-    <string name="card_caption_pinned">Épinglée</string>
     <string name="card_name_optional">Nom (facultatif)</string>
     <string name="card_widget_kind">Widget</string>
     <string name="card_widget_change">Changer</string>
-    <string name="card_height">Hauteur</string>
-    <string name="card_height_set">Définir la hauteur</string>
     <string name="card_items_label">Applis et raccourcis</string>
     <string name="card_widget_items">Raccourcis sous le widget</string>
     <string name="card_items_count">%1$d sur %2$d</string>
@@ -1018,22 +1015,22 @@
     <string name="card_item_remove">Retirer %1$s</string>
     <string name="card_large_tile">Afficher le premier en grande tuile</string>
     <string name="card_summary_widget">Widget</string>
-    <string name="card_summary_fills">Widget · Remplit la page</string>
+    <string name="card_summary_fills">Widget · Plein écran</string>
     <plurals name="card_items_summary">
         <item quantity="one">%d appli ou raccourci</item>
         <item quantity="many">%d applis et raccourcis</item>
         <item quantity="other">%d applis et raccourcis</item>
     </plurals>
-    <string name="card_widget_fill_desc">La carte occupe toute la page et le flux s’y arrête au défilement.</string>
     <string name="card_frame">Arrière-plan de la carte</string>
     <string name="card_frame_desc">Désactivé, le widget s’affiche seul</string>
     <string name="card_reorder">Faites glisser pour réorganiser</string>
-    <string name="decrease">Diminuer</string>
-    <string name="increase">Augmenter</string>
     <string name="card_add_action">Ajouter une action</string>
     <string name="card_menu_edit">Modifier</string>
-    <string name="card_menu_pin">Épingler en haut</string>
-    <string name="card_menu_unpin">Désépingler</string>
+    <string name="card_fullscreen_note">Occupe tout l’écran. Le nom, les raccourcis et l’arrière-plan de la carte ne sont pas affichés.</string>
+    <string name="card_menu_add">Ajouter une carte</string>
+    <string name="card_menu_resize">Redimensionner</string>
+    <string name="card_menu_fullscreen">Plein écran</string>
+    <string name="card_menu_fullscreen_off">Quitter le plein écran</string>
     <string name="card_untitled">Carte</string>
     <string name="card_widget_unavailable">Widget indisponible</string>
     <string name="search_cards">Rechercher dans vos cartes</string>
@@ -1105,6 +1102,8 @@
     <string name="quick_start">Démarrage rapide</string>
     <string name="quick_start_subtitle">Relancer la configuration initiale</string>
     <string name="restart_supernova">Redémarrer Supernova</string>
+    <!-- The root list sits under the Supernova header (#360); Backup keeps the long form. -->
+    <string name="restart_link">Redémarrer</string>
     <string name="restart_supernova_subtitle">Fermer et rouvrir le lanceur</string>
     <string name="restart_launcher_q">Redémarrer Supernova ?</string>
     <string name="restart_launcher_message">Les paramètres et l’écran d’accueil se ferment puis se rouvrent. Rien n’est perdu.</string>
